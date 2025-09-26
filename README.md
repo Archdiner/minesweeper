@@ -116,14 +116,6 @@ The AI uses two main inference rules:
 - Python 3.6+
 - Pygame 2.0+
 
-## Contributing
-
-Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## Acknowledgments
 
 - Based on the CS50 AI course Minesweeper project
